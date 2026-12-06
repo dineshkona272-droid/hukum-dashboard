@@ -1,10 +1,15 @@
+
 {
   "name": "hukum-dashboard",
   "version": "1.0.0",
   "description": "HUKUM Dashboard for managing official Discord bots",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "@discordjs/voice": "^0.18.0",
     "bcryptjs": "^2.4.3",
